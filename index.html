@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr">
+
+<head>
+<meta charset="UTF-8" />
+<meta name="author" content="" />
+<title>Simulateur de particules 2D</title>
+
+<link type="text/css" rel="stylesheet" href="./style/ii2d.css" />
+
+<script src="./script/main.js" type="module"></script>
+ 
+
+</head>
+
+<body>
+
+<div style="margin-bottom: 10px; font-family: sans-serif;">
+  <label style="margin-right: 15px;">
+    Attraction Souris <small>(Clic droit)</small> k : 
+    <input type="number" id="input_k" value="50000" step="1000" style="width: 80px;" />
+  </label>
+  <label style="margin-right: 15px;">
+    Frottement c : 
+    <input type="number" id="input_c" value="0.1" step="0.05" style="width: 60px;" />
+  </label>
+  <button id="btn_scene1" style="margin-right: 5px;">Scène 1</button>
+  <button id="btn_scene2">Scène 2</button>
+</div>
+
+<canvas id="canvas" tabindex="1" width="600px" height="600px"></canvas>
+
+</body>
+
+</html>
+
